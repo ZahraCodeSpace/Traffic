@@ -1,0 +1,159 @@
+@import "tailwindcss"; 
+
+     body {
+            font-family: Tahoma, sans-serif;
+        }
+
+      /* ///////////////  ماشسین مقابل ////////////// */
+
+        .player-car {
+            transition: left 0.8s ease;
+        }
+
+/* //////////////// جاده /////////////// */
+
+        .road-lines {
+            animation: roadMove 0.65s linear infinite;
+        }
+
+        @keyframes roadMove {
+
+            from {
+                transform: translateY(-120px);
+            }
+
+            to {
+                transform: translateY(120px);
+            }
+
+        }
+
+/* ///////////////// ماشین مقابل ///////////// */
+
+        .enemy-car {
+            position: absolute;
+            top: -120px;
+            transition: none;
+            transform: translateX(-50%);
+        }
+
+/* /////////////////// تصادفف ///////////////////// */
+
+        .hurt {
+            animation: hurtAnimation 100ms infinite;
+        }
+
+        @keyframes hurtAnimation {
+
+            0% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+            50% {
+                opacity: 0.35;
+                transform: translateX(8px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+        }
+
+
+         /* ///////////////سکه////////////////////  */
+
+        .coin {
+            position: absolute;
+            top: -60px;
+        }
+
+
+        /* ///////////////انفجار/////////////////////  */
+
+        .explosion {
+            animation: explosionAnimation 500ms forwards;
+        }
+
+        @keyframes explosionAnimation {
+
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(2.5);
+                opacity: 0;
+            }
+
+        }
+
+
+        /* ////////////////ماشین/////////////////  */
+
+        .car-body {
+            position: relative;
+            width: 55px;
+            height: 90px;
+            border-radius: 16px;
+        }
+
+        .car-window {
+            position: absolute;
+            top: 12px;
+            left: 9px;
+            width: 37px;
+            height: 25px;
+            border-radius: 8px;
+            background: #dbeafe;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .car-window-bottom {
+            position: absolute;
+            top: 42px;
+            left: 9px;
+            width: 37px;
+            height: 15px;
+            border-radius: 5px;
+            background: #dbeafe;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .car-light-left {
+            position: absolute;
+            bottom: 8px;
+            left: 7px;
+            width: 10px;
+            height: 7px;
+            border-radius: 4px;
+            background: #fef08a;
+        }
+
+        .car-light-right {
+            position: absolute;
+            bottom: 8px;
+            right: 7px;
+            width: 10px;
+            height: 7px;
+            border-radius: 4px;
+            background: #fef08a;
+        }
+
+
+     /* ////////////////برای موبایل///////////////////  */
+
+        .control-button {
+            touch-action: manipulation;
+            user-select: none;
+        }
+
+
+ /* /////////////فوترررررر//////////////////////  */
+        
+ 
+
+       
